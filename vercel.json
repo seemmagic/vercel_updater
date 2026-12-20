@@ -14,8 +14,8 @@
     { "source": "/webgather/", "destination": "/webgather/windows/index.html" },
     { "source": "/webgather/windows", "destination": "/webgather/windows/index.html" },
     { "source": "/webgather/windows/", "destination": "/webgather/windows/index.html" },
-    { "source": "/", "destination": "https://test-1111111111111111111111111111111111711111111111130406.myshopify.com/" },
-    { "source": "/(.*)", "destination": "https://test-1111111111111111111111111111111111711111111111130406.myshopify.com/$1" }
+    { "source": "/", "destination": "https://fortest-zocbkm4z.myshopify.com/" },
+    { "source": "/(.*)", "destination": "https://fortest-zocbkm4z.myshopify.com/$1" }
   ],
   "headers": [
     {
